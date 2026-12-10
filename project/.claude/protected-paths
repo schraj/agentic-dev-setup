@@ -1,0 +1,12 @@
+# Paths the agent must not edit. One pattern per line.
+# A trailing slash protects a whole directory. Other lines are shell-style globs,
+# matched against the path from the project root and against the file name.
+
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.json
+.claude/protected-paths
+.claude/hooks/
+.github/workflows/
