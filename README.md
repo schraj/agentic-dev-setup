@@ -38,6 +38,6 @@ The agent creates `tasks/todo.md` and `tasks/lessons.md` in each project as it w
 
 ## Origin
 
-The workflow, task management and core principles sections are adapted from guidance attributed
-to Boris Cherny, the creator of Claude Code. "Check every assertion at the bytes" was added from
+The workflow, task management and core principles sections are adapted from guidance by
+Boris Cherny, the creator of Claude Code. "Check every assertion at the bytes" was added from
 experience running long unattended agent builds.
